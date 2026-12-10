@@ -5,34 +5,83 @@ on:
     branches:
       - main
       - master
+    paths:
+      - "src/**"
+      - "public/images/**"
+      - "public/data/pointcloud/**"
+      - "scripts/**"
+      - "data/**/*.json"
+      - "data/**/*.csv"
+      - "data/**/*.geojson"
+      - "requirements.txt"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - "tsconfig.json"
+      - "postcss.config.mjs"
+      - "eslint.config.mjs"
+      - "components.json"
+      - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
+    inputs:
+      run_python_pipeline:
+        description: "Re-run Python analytical & pointcloud pipeline (scripts/run_pipeline.py)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    concurrency:
+      group: "pages-build-${{ github.ref }}"
+      cancel-in-progress: true
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detect whether Python pipeline inputs changed
+        id: pipeline_check
+        shell: bash
+        env:
+          EVENT_NAME: "${{ github.event_name }}"
+          FORCE_PYTHON: "${{ inputs.run_python_pipeline }}"
+          BEFORE_SHA: "${{ github.event.before }}"
+          AFTER_SHA: "${{ github.sha }}"
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$FORCE_PYTHON" = "true" ]; then
+            echo "run_python=true" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+            CHANGED=$(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA")
+            if printf '%s\n' "$CHANGED" | grep -Eq '^(scripts/|requirements\.txt$|data/.*\.(json|csv|geojson)$)'; then
+              echo "run_python=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "run_python=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "run_python=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python
+        if: steps.pipeline_check.outputs.run_python == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: "pip"
 
       - name: Install Python dependencies
+        if: steps.pipeline_check.outputs.run_python == 'true'
         run: pip install -r requirements.txt
 
       - name: Run CLEAR analytical pipeline
+        if: steps.pipeline_check.outputs.run_python == 'true'
         run: python3 scripts/run_pipeline.py
 
       - name: Set up Node.js
@@ -43,6 +92,14 @@ jobs:
 
       - name: Install Node.js dependencies
         run: npm ci
+
+      - name: Cache Next.js build artifacts
+        uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: nextjs-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ hashFiles('src/**', 'next.config.ts') }}
+          restore-keys: |
+            nextjs-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-
 
       - name: Configure GitHub Pages
         id: pages
@@ -95,6 +152,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: "pages-deploy"
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
