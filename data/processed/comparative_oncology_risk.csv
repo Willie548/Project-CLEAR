@@ -1,0 +1,5 @@
+scenario_key,exposure_scenario,vape_puffs_per_day,cigs_per_day,total_toxicant_intake_ug_day,acrolein_hazard_quotient,non_cancer_respiratory_hazard_index,total_lifetime_excess_cancer_risk,lecr_cases_per_100k
+pod_moderate,"Exclusive Pod Vaper (Moderate: 150 puffs/day, 10W)",150,0,57.48,30.0,30.7,3.699e-05,3.7
+sub_ohm_heavy,"Exclusive Sub-Ohm Vaper (Heavy: 400 puffs/day, 25W)",400,0,3168.94,1450.0,1471.0,0.0010921,109.2
+combustible_smoker,Combustible Cigarette Smoker (15 cigarettes/day),0,15,2331.13,1207.5,1221.8,0.0011675,116.7
+dual_user,Dual-User (250 high-power puffs + 10 cigarettes/day),250,10,3534.68,1711.2,1733.9,0.0014609,146.1

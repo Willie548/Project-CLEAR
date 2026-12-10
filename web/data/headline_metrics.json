@@ -1,0 +1,41 @@
+{
+  "project": "CLEAR",
+  "full_title": "Canadian Landscape of E-cigarette Awareness & Research",
+  "author": "Willie Wu",
+  "ctns_cycles": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "ctns_2022_young_adult_vaping_pct": 19.7,
+  "ctns_2022_young_adult_ci": [
+    17.9,
+    21.5
+  ],
+  "ctns_2022_youth_15_19_vaping_pct": 13.6,
+  "ctns_2022_youth_15_19_ci": [
+    12.2,
+    15.0
+  ],
+  "ctns_2022_adults_25plus_vaping_pct": 3.9,
+  "ctns_2022_young_adult_ever_vaped_pct": 47.5,
+  "ctns_2022_young_adult_daily_pct": 10.1,
+  "ctns_2022_youth_daily_pct": 6.5,
+  "ctns_2022_fruit_flavour_overall_pct": 53.4,
+  "ctns_2022_fruit_flavour_15_19_pct": 63.1,
+  "ctns_2022_odds_ratio_20_24_vs_25plus": 6.05,
+  "lcins_share_pct": "15-20",
+  "cmaj_2024_lung_cancer_cases": 32100,
+  "cmaj_2024_lung_cancer_asir": 63.8,
+  "cmaj_2024_lung_cancer_deaths": 20700,
+  "ccs_2023_canada_excl_qc_lung_asir": 58.9,
+  "ccs_2023_canada_excl_qc_lung_asir_male": 60.1,
+  "ccs_2023_canada_excl_qc_lung_asir_female": 58.4,
+  "canada_radon_homes_above_200_bq_pct": 6.9,
+  "radon_peak_province": "New Brunswick (20.6%)",
+  "sub_ohm_acrolein_hq": 1450.0,
+  "sub_ohm_non_cancer_hi": 1471.0,
+  "sub_ohm_lecr_per_100k": 109.2,
+  "dual_user_lecr_per_100k": 146.1
+}

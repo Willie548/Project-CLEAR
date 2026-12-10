@@ -1,0 +1,558 @@
+{
+  "metadata": {
+    "step": "04_toxicology_and_oncogenesis",
+    "project": "CLEAR",
+    "author": "Willie Wu",
+    "frameworks": [
+      "U.S. EPA IRIS (Acrolein RfC 0.02 ug/m3; Formaldehyde, Acetaldehyde, Cd, Ni IURs)",
+      "CalEPA OEHHA (Lead, NNN, NNK cancer potency)",
+      "IARC Monographs (Vol. 128 Acrolein Group 2A)"
+    ]
+  },
+  "analytes": [
+    {
+      "analyte": "Formaldehyde",
+      "chemical_formula": "CH2O",
+      "analyte_class": "Volatile Carbonyl",
+      "iarc_carcinogen_group": "Group 1",
+      "e_cig_standard_ug_per_puff": 0.15,
+      "e_cig_high_power_ug_per_puff": 3.5,
+      "cigarette_smoke_ug_per_puff": 2.68,
+      "non_cancer_rfc_ug_m3": 7.0,
+      "rfc_agency": "U.S. EPA IRIS (2024 RfC = 7.0 ug/m3)",
+      "cancer_iur_per_ug_m3": 1.1e-05,
+      "iur_agency": "U.S. EPA IRIS (2024 Final IUR = 1.1e-5 per ug/m3, ADAF-adjusted NPC)",
+      "target_biological_pathway": "DNA-protein crosslinks, nasopharyngeal/bronchial dysplasia, TP53 damage",
+      "citation_pmids": [
+        "23467656",
+        "27461870",
+        "25607446"
+      ]
+    },
+    {
+      "analyte": "Acrolein",
+      "chemical_formula": "C3H4O",
+      "analyte_class": "Unsaturated Aldehyde",
+      "iarc_carcinogen_group": "Group 2A (Monograph 128, 2021)",
+      "e_cig_standard_ug_per_puff": 0.08,
+      "e_cig_high_power_ug_per_puff": 1.45,
+      "cigarette_smoke_ug_per_puff": 3.22,
+      "non_cancer_rfc_ug_m3": 0.02,
+      "rfc_agency": "U.S. EPA IRIS RfC = 0.02 ug/m3",
+      "cancer_iur_per_ug_m3": null,
+      "iur_agency": "No EPA IRIS cancer IUR (evaluated via non-cancer HQ = C/RfC)",
+      "target_biological_pathway": "Mucociliary dynein alkylation, ciliary stasis, airway epithelial lesions, GSH depletion",
+      "citation_pmids": [
+        "33248467",
+        "27461870",
+        "23467656"
+      ]
+    },
+    {
+      "analyte": "Acetaldehyde",
+      "chemical_formula": "C2H4O",
+      "analyte_class": "Volatile Carbonyl",
+      "iarc_carcinogen_group": "Group 2B",
+      "e_cig_standard_ug_per_puff": 0.05,
+      "e_cig_high_power_ug_per_puff": 2.1,
+      "cigarette_smoke_ug_per_puff": 9.6,
+      "non_cancer_rfc_ug_m3": 9.0,
+      "rfc_agency": "U.S. EPA IRIS RfC = 9.0 ug/m3",
+      "cancer_iur_per_ug_m3": 2.2e-06,
+      "iur_agency": "U.S. EPA IRIS (2.2e-6 per ug/m3)",
+      "target_biological_pathway": "N2-ethylidene-dG DNA adducts, olfactory & respiratory epithelial degeneration",
+      "citation_pmids": [
+        "23467656",
+        "27461870"
+      ]
+    },
+    {
+      "analyte": "NNK",
+      "chemical_formula": "C10H15N3O2",
+      "analyte_class": "Tobacco-Specific Nitrosamine (TSNA)",
+      "iarc_carcinogen_group": "Group 1",
+      "e_cig_standard_ug_per_puff": 0.0001,
+      "e_cig_high_power_ug_per_puff": 0.0003,
+      "cigarette_smoke_ug_per_puff": 0.0061,
+      "non_cancer_rfc_ug_m3": null,
+      "rfc_agency": "No non-cancer RfC",
+      "cancer_iur_per_ug_m3": 0.014,
+      "iur_agency": "CalEPA OEHHA (CPF 49 [mg/kg-d]^-1 * 20 m3/d / 70,000 = 1.4e-2 [ug/m3]^-1; Prop 65 NSRL 0.014 ug/day)",
+      "target_biological_pathway": "CYP2A6 activation to O6-methylguanine adducts, G->A KRAS codon 12/13 transversions",
+      "citation_pmids": [
+        "23467656",
+        "31591243"
+      ]
+    },
+    {
+      "analyte": "NNN",
+      "chemical_formula": "C9H11N3O",
+      "analyte_class": "Tobacco-Specific Nitrosamine (TSNA)",
+      "iarc_carcinogen_group": "Group 1",
+      "e_cig_standard_ug_per_puff": 2e-05,
+      "e_cig_high_power_ug_per_puff": 6e-05,
+      "cigarette_smoke_ug_per_puff": 0.0098,
+      "non_cancer_rfc_ug_m3": null,
+      "rfc_agency": "No non-cancer RfC",
+      "cancer_iur_per_ug_m3": 0.0004,
+      "iur_agency": "CalEPA OEHHA (4.0e-4 per ug/m3; NSRL 0.5 ug/day)",
+      "target_biological_pathway": "Upper aerodigestive and bronchial epithelial DNA pyridyloxobutylation",
+      "citation_pmids": [
+        "23467656"
+      ]
+    },
+    {
+      "analyte": "Cadmium (Cd)",
+      "chemical_formula": "Cd",
+      "analyte_class": "Heavy Metal (Coil & solder trace)",
+      "iarc_carcinogen_group": "Group 1",
+      "e_cig_standard_ug_per_puff": 0.0008,
+      "e_cig_high_power_ug_per_puff": 0.002,
+      "cigarette_smoke_ug_per_puff": 0.008,
+      "non_cancer_rfc_ug_m3": 0.02,
+      "rfc_agency": "CalEPA OEHHA Chronic REL = 0.02 ug/m3",
+      "cancer_iur_per_ug_m3": 0.0018,
+      "iur_agency": "U.S. EPA IRIS (1.8e-3 per ug/m3)",
+      "target_biological_pathway": "Inhibits DNA mismatch repair, oxidative stress, persistent parenchymal retention",
+      "citation_pmids": [
+        "23467656",
+        "29467105"
+      ]
+    },
+    {
+      "analyte": "Nickel (Ni)",
+      "chemical_formula": "Ni",
+      "analyte_class": "Heavy Metal (Nichrome coil leaching)",
+      "iarc_carcinogen_group": "Group 1",
+      "e_cig_standard_ug_per_puff": 0.0013,
+      "e_cig_high_power_ug_per_puff": 0.015,
+      "cigarette_smoke_ug_per_puff": 0.005,
+      "non_cancer_rfc_ug_m3": 0.09,
+      "rfc_agency": "ATSDR Chronic Inhalation MRL = 0.09 ug/m3 (Olmedo 2018)",
+      "cancer_iur_per_ug_m3": 0.00024,
+      "iur_agency": "U.S. EPA IRIS (2.4e-4 per ug/m3, refinery dust)",
+      "target_biological_pathway": "Histone demethylase inhibition (H3K9me3), epigenetic silencing, HIF-1alpha activation",
+      "citation_pmids": [
+        "29467105",
+        "23467656"
+      ]
+    },
+    {
+      "analyte": "Lead (Pb)",
+      "chemical_formula": "Pb",
+      "analyte_class": "Heavy Metal (Solder & alloy leaching)",
+      "iarc_carcinogen_group": "Group 2A",
+      "e_cig_standard_ug_per_puff": 0.001,
+      "e_cig_high_power_ug_per_puff": 0.005,
+      "cigarette_smoke_ug_per_puff": 0.012,
+      "non_cancer_rfc_ug_m3": null,
+      "rfc_agency": "U.S. EPA NAAQS 0.15 ug/m3 (blood-lead endpoint; no IRIS RfC)",
+      "cancer_iur_per_ug_m3": 1.2e-05,
+      "iur_agency": "CalEPA OEHHA (1.2e-5 per ug/m3)",
+      "target_biological_pathway": "Zinc-finger displacement, ROS generation, chromosomal aberration",
+      "citation_pmids": [
+        "29467105",
+        "23467656"
+      ]
+    },
+    {
+      "analyte": "Diacetyl (2,3-Butanedione)",
+      "chemical_formula": "C4H6O2",
+      "analyte_class": "Flavouring Diketone",
+      "iarc_carcinogen_group": "Not classified (Respiratory toxicant)",
+      "e_cig_standard_ug_per_puff": 0.1,
+      "e_cig_high_power_ug_per_puff": 0.85,
+      "cigarette_smoke_ug_per_puff": 0.0,
+      "non_cancer_rfc_ug_m3": 17.6,
+      "rfc_agency": "NIOSH REL TWA = 5 ppb (~17.6 ug/m3)",
+      "cancer_iur_per_ug_m3": null,
+      "iur_agency": "No cancer IUR (non-cancer bronchiolitis obliterans endpoint)",
+      "target_biological_pathway": "Bronchiolar epithelial necrosis and obliterative fibrosis ('popcorn lung')",
+      "citation_pmids": [
+        "27461870"
+      ]
+    }
+  ],
+  "dosimetry_params": {
+    "tidal_volume_m3_day": 20.0,
+    "puffs_per_cigarette": 10.0,
+    "wattage_min": 8,
+    "wattage_max": 45,
+    "wattage_reference_standard": 10,
+    "wattage_reference_high": 25,
+    "puffs_min": 0,
+    "puffs_max": 600,
+    "cigs_min": 0,
+    "cigs_max": 30,
+    "methodology_note": "Non-cancer Hazard Quotient (HQ = C / RfC) and Hazard Index (HI = sum HQ) are computed separately from Lifetime Excess Cancer Risk (LECR = sum C_i * IUR_i). Acrolein contributes strictly to Non-Cancer HI via EPA IRIS RfC = 0.02 ug/m3."
+  },
+  "comparative_risk_scenarios": {
+    "pod_moderate": {
+      "scenario_key": "pod_moderate",
+      "scenario_name": "Exclusive Pod Vaper (Moderate: 150 puffs/day, 10W)",
+      "vape_puffs_per_day": 150,
+      "combustible_cigs_per_day": 0,
+      "total_toxicant_intake_ug_day": 57.48,
+      "acrolein_hazard_quotient": 30.0,
+      "non_cancer_respiratory_hazard_index": 30.7,
+      "total_lifetime_excess_cancer_risk": 3.699e-05,
+      "cancer_risk_per_100k_population": 3.7,
+      "chemical_breakdown": [
+        {
+          "analyte": "Formaldehyde",
+          "daily_intake_ug": 22.5,
+          "equivalent_airborne_conc_ug_m3": 1.125,
+          "non_cancer_hq": 0.16,
+          "lifetime_excess_cancer_risk": 1.2375e-05
+        },
+        {
+          "analyte": "Acrolein",
+          "daily_intake_ug": 12.0,
+          "equivalent_airborne_conc_ug_m3": 0.6,
+          "non_cancer_hq": 30.0,
+          "lifetime_excess_cancer_risk": null
+        },
+        {
+          "analyte": "Acetaldehyde",
+          "daily_intake_ug": 7.5,
+          "equivalent_airborne_conc_ug_m3": 0.375,
+          "non_cancer_hq": 0.04,
+          "lifetime_excess_cancer_risk": 8.25e-07
+        },
+        {
+          "analyte": "NNK",
+          "daily_intake_ug": 0.015,
+          "equivalent_airborne_conc_ug_m3": 0.0008,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 1.05e-05
+        },
+        {
+          "analyte": "NNN",
+          "daily_intake_ug": 0.003,
+          "equivalent_airborne_conc_ug_m3": 0.0002,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 6e-08
+        },
+        {
+          "analyte": "Cadmium (Cd)",
+          "daily_intake_ug": 0.12,
+          "equivalent_airborne_conc_ug_m3": 0.006,
+          "non_cancer_hq": 0.3,
+          "lifetime_excess_cancer_risk": 1.08e-05
+        },
+        {
+          "analyte": "Nickel (Ni)",
+          "daily_intake_ug": 0.195,
+          "equivalent_airborne_conc_ug_m3": 0.0097,
+          "non_cancer_hq": 0.11,
+          "lifetime_excess_cancer_risk": 2.34e-06
+        },
+        {
+          "analyte": "Lead (Pb)",
+          "daily_intake_ug": 0.15,
+          "equivalent_airborne_conc_ug_m3": 0.0075,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 9e-08
+        },
+        {
+          "analyte": "Diacetyl (2,3-Butanedione)",
+          "daily_intake_ug": 15.0,
+          "equivalent_airborne_conc_ug_m3": 0.75,
+          "non_cancer_hq": 0.04,
+          "lifetime_excess_cancer_risk": null
+        }
+      ]
+    },
+    "sub_ohm_heavy": {
+      "scenario_key": "sub_ohm_heavy",
+      "scenario_name": "Exclusive Sub-Ohm Vaper (Heavy: 400 puffs/day, 25W)",
+      "vape_puffs_per_day": 400,
+      "combustible_cigs_per_day": 0,
+      "total_toxicant_intake_ug_day": 3168.94,
+      "acrolein_hazard_quotient": 1450.0,
+      "non_cancer_respiratory_hazard_index": 1471.0,
+      "total_lifetime_excess_cancer_risk": 0.0010921,
+      "cancer_risk_per_100k_population": 109.2,
+      "chemical_breakdown": [
+        {
+          "analyte": "Formaldehyde",
+          "daily_intake_ug": 1400.0,
+          "equivalent_airborne_conc_ug_m3": 70.0,
+          "non_cancer_hq": 10.0,
+          "lifetime_excess_cancer_risk": 0.00077
+        },
+        {
+          "analyte": "Acrolein",
+          "daily_intake_ug": 580.0,
+          "equivalent_airborne_conc_ug_m3": 29.0,
+          "non_cancer_hq": 1450.0,
+          "lifetime_excess_cancer_risk": null
+        },
+        {
+          "analyte": "Acetaldehyde",
+          "daily_intake_ug": 840.0,
+          "equivalent_airborne_conc_ug_m3": 42.0,
+          "non_cancer_hq": 4.67,
+          "lifetime_excess_cancer_risk": 9.24e-05
+        },
+        {
+          "analyte": "NNK",
+          "daily_intake_ug": 0.12,
+          "equivalent_airborne_conc_ug_m3": 0.006,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 8.4e-05
+        },
+        {
+          "analyte": "NNN",
+          "daily_intake_ug": 0.024,
+          "equivalent_airborne_conc_ug_m3": 0.0012,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 4.8e-07
+        },
+        {
+          "analyte": "Cadmium (Cd)",
+          "daily_intake_ug": 0.8,
+          "equivalent_airborne_conc_ug_m3": 0.04,
+          "non_cancer_hq": 2.0,
+          "lifetime_excess_cancer_risk": 7.2e-05
+        },
+        {
+          "analyte": "Nickel (Ni)",
+          "daily_intake_ug": 6.0,
+          "equivalent_airborne_conc_ug_m3": 0.3,
+          "non_cancer_hq": 3.33,
+          "lifetime_excess_cancer_risk": 7.2e-05
+        },
+        {
+          "analyte": "Lead (Pb)",
+          "daily_intake_ug": 2.0,
+          "equivalent_airborne_conc_ug_m3": 0.1,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 1.2e-06
+        },
+        {
+          "analyte": "Diacetyl (2,3-Butanedione)",
+          "daily_intake_ug": 340.0,
+          "equivalent_airborne_conc_ug_m3": 17.0,
+          "non_cancer_hq": 0.97,
+          "lifetime_excess_cancer_risk": null
+        }
+      ]
+    },
+    "combustible_smoker": {
+      "scenario_key": "combustible_smoker",
+      "scenario_name": "Combustible Cigarette Smoker (15 cigarettes/day)",
+      "vape_puffs_per_day": 0,
+      "combustible_cigs_per_day": 15,
+      "total_toxicant_intake_ug_day": 2331.13,
+      "acrolein_hazard_quotient": 1207.5,
+      "non_cancer_respiratory_hazard_index": 1221.8,
+      "total_lifetime_excess_cancer_risk": 0.0011675,
+      "cancer_risk_per_100k_population": 116.7,
+      "chemical_breakdown": [
+        {
+          "analyte": "Formaldehyde",
+          "daily_intake_ug": 402.0,
+          "equivalent_airborne_conc_ug_m3": 20.1,
+          "non_cancer_hq": 2.87,
+          "lifetime_excess_cancer_risk": 0.0002211
+        },
+        {
+          "analyte": "Acrolein",
+          "daily_intake_ug": 483.0,
+          "equivalent_airborne_conc_ug_m3": 24.15,
+          "non_cancer_hq": 1207.5,
+          "lifetime_excess_cancer_risk": null
+        },
+        {
+          "analyte": "Acetaldehyde",
+          "daily_intake_ug": 1440.0,
+          "equivalent_airborne_conc_ug_m3": 72.0,
+          "non_cancer_hq": 8.0,
+          "lifetime_excess_cancer_risk": 0.0001584
+        },
+        {
+          "analyte": "NNK",
+          "daily_intake_ug": 0.915,
+          "equivalent_airborne_conc_ug_m3": 0.0457,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 0.0006405
+        },
+        {
+          "analyte": "NNN",
+          "daily_intake_ug": 1.47,
+          "equivalent_airborne_conc_ug_m3": 0.0735,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 2.94e-05
+        },
+        {
+          "analyte": "Cadmium (Cd)",
+          "daily_intake_ug": 1.2,
+          "equivalent_airborne_conc_ug_m3": 0.06,
+          "non_cancer_hq": 3.0,
+          "lifetime_excess_cancer_risk": 0.000108
+        },
+        {
+          "analyte": "Nickel (Ni)",
+          "daily_intake_ug": 0.75,
+          "equivalent_airborne_conc_ug_m3": 0.0375,
+          "non_cancer_hq": 0.42,
+          "lifetime_excess_cancer_risk": 9e-06
+        },
+        {
+          "analyte": "Lead (Pb)",
+          "daily_intake_ug": 1.8,
+          "equivalent_airborne_conc_ug_m3": 0.09,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 1.08e-06
+        },
+        {
+          "analyte": "Diacetyl (2,3-Butanedione)",
+          "daily_intake_ug": 0.0,
+          "equivalent_airborne_conc_ug_m3": 0.0,
+          "non_cancer_hq": 0.0,
+          "lifetime_excess_cancer_risk": null
+        }
+      ]
+    },
+    "dual_user": {
+      "scenario_key": "dual_user",
+      "scenario_name": "Dual-User (250 high-power puffs + 10 cigarettes/day)",
+      "vape_puffs_per_day": 250,
+      "combustible_cigs_per_day": 10,
+      "total_toxicant_intake_ug_day": 3534.68,
+      "acrolein_hazard_quotient": 1711.2,
+      "non_cancer_respiratory_hazard_index": 1733.9,
+      "total_lifetime_excess_cancer_risk": 0.0014609,
+      "cancer_risk_per_100k_population": 146.1,
+      "chemical_breakdown": [
+        {
+          "analyte": "Formaldehyde",
+          "daily_intake_ug": 1143.0,
+          "equivalent_airborne_conc_ug_m3": 57.15,
+          "non_cancer_hq": 8.16,
+          "lifetime_excess_cancer_risk": 0.00062865
+        },
+        {
+          "analyte": "Acrolein",
+          "daily_intake_ug": 684.5,
+          "equivalent_airborne_conc_ug_m3": 34.225,
+          "non_cancer_hq": 1711.25,
+          "lifetime_excess_cancer_risk": null
+        },
+        {
+          "analyte": "Acetaldehyde",
+          "daily_intake_ug": 1485.0,
+          "equivalent_airborne_conc_ug_m3": 74.25,
+          "non_cancer_hq": 8.25,
+          "lifetime_excess_cancer_risk": 0.00016335
+        },
+        {
+          "analyte": "NNK",
+          "daily_intake_ug": 0.685,
+          "equivalent_airborne_conc_ug_m3": 0.0342,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 0.0004795
+        },
+        {
+          "analyte": "NNN",
+          "daily_intake_ug": 0.995,
+          "equivalent_airborne_conc_ug_m3": 0.0498,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 1.99e-05
+        },
+        {
+          "analyte": "Cadmium (Cd)",
+          "daily_intake_ug": 1.3,
+          "equivalent_airborne_conc_ug_m3": 0.065,
+          "non_cancer_hq": 3.25,
+          "lifetime_excess_cancer_risk": 0.000117
+        },
+        {
+          "analyte": "Nickel (Ni)",
+          "daily_intake_ug": 4.25,
+          "equivalent_airborne_conc_ug_m3": 0.2125,
+          "non_cancer_hq": 2.36,
+          "lifetime_excess_cancer_risk": 5.1e-05
+        },
+        {
+          "analyte": "Lead (Pb)",
+          "daily_intake_ug": 2.45,
+          "equivalent_airborne_conc_ug_m3": 0.1225,
+          "non_cancer_hq": null,
+          "lifetime_excess_cancer_risk": 1.47e-06
+        },
+        {
+          "analyte": "Diacetyl (2,3-Butanedione)",
+          "daily_intake_ug": 212.5,
+          "equivalent_airborne_conc_ug_m3": 10.625,
+          "non_cancer_hq": 0.6,
+          "lifetime_excess_cancer_risk": null
+        }
+      ]
+    }
+  },
+  "molecular_oncogenesis_pathways": [
+    {
+      "step_number": 1,
+      "pathway_name": "Thermal Solvent Pyrolysis & Oxidative Stress",
+      "primary_agents": "Acrolein, Formaldehyde, Acetaldehyde, Reactive Oxygen Species (ROS)",
+      "cellular_target": "Bronchial epithelial glutathione (GSH) & mitochondrial membranes",
+      "molecular_mechanism": "Coil heating (>200 C; Sleiman et al. 2016) dehydrates glycerol to acrolein and oxidizes propylene glycol to formaldehyde/acetaldehyde, depleting intracellular GSH and generating 8-OHdG DNA lesions.",
+      "clinical_hallmark": "Acute airway oxidative stress and surfactant disruption.",
+      "citations": [
+        "PMID:27461870",
+        "PMID:23467656"
+      ]
+    },
+    {
+      "step_number": 2,
+      "pathway_name": "Acrolein-Mediated Ciliary Paralysis",
+      "primary_agents": "Acrolein (IARC Group 2A; EPA IRIS RfC = 0.02 ug/m3), Diacetyl",
+      "cellular_target": "Pseudostratified ciliated columnar epithelium & terminal bronchioles",
+      "molecular_mechanism": "Acrolein forms Michael adducts on axonemal dynein cysteines, arresting mucociliary clearance; at non-cancer concentrations orders of magnitude above EPA IRIS RfC (0.02 ug/m3), inhaled toxicants stagnate distally.",
+      "clinical_hallmark": "Ciliary stasis, MUC5AC hypersecretion, and bronchiolar micro-scarring.",
+      "citations": [
+        "PMID:33248467",
+        "PMID:27461870"
+      ]
+    },
+    {
+      "step_number": 3,
+      "pathway_name": "Direct DNA Alkylation & Adduct Mutagenesis",
+      "primary_agents": "NNK, NNN, Formaldehyde (2024 IUR 1.1e-5), Acetaldehyde (IUR 2.2e-6)",
+      "cellular_target": "Bronchial basal stem cells & alveolar type II progenitors",
+      "molecular_mechanism": "Nitrosation products and carbonyls generate O6-methylguanine and DNA-protein crosslinks while impairing nucleotide/base-excision repair (Tang et al. PNAS 2019), yielding KRAS/TP53 smoking-associated mutational signatures.",
+      "clinical_hallmark": "Clonal DNA mutagenesis and genomic instability.",
+      "citations": [
+        "PMID:31591243",
+        "PMID:25607446"
+      ]
+    },
+    {
+      "step_number": 4,
+      "pathway_name": "PM2.5 & Macrophage IL-1beta Tumor Promotion",
+      "primary_agents": "Fine Particulate Matter (PM2.5 <=2.5 um), Radon Alpha Particles",
+      "cellular_target": "Pre-existing EGFR-mutant alveolar type II cells & resident macrophages",
+      "molecular_mechanism": "In never-smokers harboring pre-existing EGFR driver mutations (present in ~18% of normal lung tissue), airborne PM2.5 triggers macrophage influx and IL-1beta release, reprogramming alveolar type II cells into a progenitor-like tumor-initiating state without adding new driver mutations (Hill & Swanton, Nature 2023).",
+      "clinical_hallmark": "Non-mutagenic tumor promotion driving LCINS (EGFR/ALK/ROS1 adenocarcinoma).",
+      "citations": [
+        "PMID:37020004",
+        "PMID:38195910",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "step_number": 5,
+      "pathway_name": "Metal-Driven Epigenetic Silencing & EMT",
+      "primary_agents": "Nickel (IUR 2.4e-4), Cadmium (IUR 1.8e-3), Lead (IUR 1.2e-5)",
+      "cellular_target": "Histone demethylases & airway basement membrane",
+      "molecular_mechanism": "Coil-leached metals (Olmedo et al. 2018; 57% of aerosols exceed ATSDR Ni MRL) inhibit Fe2+-dependent histone demethylases, driving H3K9me3 silencing and HIF-1alpha/VEGF angiogenesis.",
+      "clinical_hallmark": "Loss of cell-cycle checkpoints and pre-invasive epithelial-mesenchymal transition.",
+      "citations": [
+        "PMID:29467105",
+        "PMID:23467656"
+      ]
+    }
+  ]
+}

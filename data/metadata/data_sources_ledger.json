@@ -1,0 +1,85 @@
+{
+  "project": "CLEAR (Canadian Landscape of E-cigarette Awareness & Research)",
+  "version": "2.0.0",
+  "author": "Willie Wu",
+  "created_at": "2026-12-09T01:07:33Z",
+  "license": "Open Data Commons Open Database License (ODbL) / MIT License for Analytical Code",
+  "literature_notices": {
+    "pubmed_ncbi": "https://pubmed.ncbi.nlm.nih.gov/disclaimer/ | https://www.ncbi.nlm.nih.gov/home/about/policies/",
+    "openalex": "https://help.openalex.org/"
+  },
+  "provenance_ledger": [
+    {
+      "source_id": "STATCAN-CTNS-2019-2022",
+      "title": "Canadian Tobacco and Nicotine Survey (CTNS) 2019, 2020, 2021, and 2022 Cycles",
+      "publisher": "Statistics Canada / Health Canada",
+      "data_type": "Cross-sectional survey detailed tables and microdata summaries",
+      "coverage": "10 Canadian provinces (territories not sampled), non-institutionalized population aged 15 and older",
+      "doi_or_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/230911/dq230911a-eng.htm",
+      "tables_referenced": [
+        "CTNS 2022 Table 1: Smoking status, by age group and gender, 2022",
+        "CTNS 2022 Table 5: Past-30-day use of individual tobacco products and vaping, by age group and gender, 2022",
+        "CTNS 2022 Table 6: Past-30-day vaping, by province and age group, 2022",
+        "CTNS 2022 Table 7: Pattern of vape use over the past 30 days, by age group and gender, 2022",
+        "CTNS 2022 Table 9: Most often used flavour among past-30-day vapers, 2022",
+        "CTNS 2022 Table 12: Smoking status among past-30-day vapers, 2022",
+        "StatCan Table 13-10-0836-01 / 13-10-0837-01 / 13-10-0838-01"
+      ],
+      "access_date": "2026-12-09",
+      "variables_used": [
+        "Past-30-day vaping prevalence by age group (15-19, 20-24, 25+)",
+        "Provincial past-30-day vaping (15+ and 95% CIs, 10 provinces; territories null)",
+        "Daily vaping prevalence (2022: 15-19 = 6.5%, 20-24 = 10.1%, 25+ = 2.0%)",
+        "Ever vaped prevalence (2022: 20-24 = 47.5%, 15-19 = 30.0%, 25+ = 14.7%)",
+        "Most-used flavour (2022: Fruit 53.4% overall, 63.1% in 15-19, 59.6% in 20-24, 48.1% in 25+)"
+      ]
+    },
+    {
+      "source_id": "HC-RADON-2012",
+      "title": "Cross-Canada Survey of Radon Concentrations in Homes - Final Report (Table 3)",
+      "publisher": "Health Canada",
+      "data_type": "National residential indoor radon survey",
+      "coverage": "All 10 provinces and 3 territories",
+      "doi_or_url": "https://publications.gc.ca/site/eng/9.696793/publication.html",
+      "variables_used": [
+        "Percentage of homes exceeding 200 Bq/m3 Canadian guideline across all 13 jurisdictions (Canada 6.9%, NB 20.6%, YT 19.6%, MB 19.4%, etc.)"
+      ]
+    },
+    {
+      "source_id": "CCS-2023-CMAJ-2024",
+      "title": "Canadian Cancer Statistics 2023 (Table 1.4) & Brenner et al., CMAJ 2024 (DOI: 10.1503/cmaj.240095)",
+      "publisher": "Canadian Cancer Society / Statistics Canada / PHAC / CMAJ",
+      "data_type": "National cancer registry projections",
+      "coverage": "Canada national (2024: 32,100 lung cancer cases, ASIR 63.8; CCS 2023 Table 1.2 Canada excl. QC 58.9/100k, M 60.1 / F 58.4) and 9 provinces in CCS 2023 Table 1.4 (Males & Females + Table S1.7 sex-weighted midpoint; QC uses separate method; territories excluded due to small counts)",
+      "doi_or_url": "https://cdn.cancer.ca/-/media/files/research/cancer-statistics/2023-statistics/2023_pdf_en.pdf",
+      "pmid": "38740416"
+    },
+    {
+      "source_id": "IARC-EPA-IRIS-OEHHA",
+      "title": "IARC Monographs (incl. Vol. 128 Acrolein Group 2A), U.S. EPA IRIS & CalEPA OEHHA",
+      "publisher": "WHO IARC / U.S. EPA / California OEHHA",
+      "data_type": "Toxicological benchmark profiles (separated Non-Cancer RfC vs Cancer IUR)",
+      "coverage": "International toxicological reference limits",
+      "doi_or_url": "https://iris.epa.gov/AtoZ/?list_type=alpha",
+      "compounds_analyzed": [
+        {"compound": "Formaldehyde", "iarc_class": "Group 1", "cancer_iur_per_ug_m3": 1.1e-5, "non_cancer_rfc_ug_m3": 7.0, "note": "U.S. EPA IRIS 2024 Final IUR = 1.1e-5 per ug/m3 (ADAF-adjusted NPC) and RfC = 7.0 ug/m3"},
+        {"compound": "Acrolein", "iarc_class": "Group 2A (Monograph 128, 2021)", "cancer_iur_per_ug_m3": null, "non_cancer_rfc_ug_m3": 0.02},
+        {"compound": "Acetaldehyde", "iarc_class": "Group 2B", "cancer_iur_per_ug_m3": 2.2e-6, "non_cancer_rfc_ug_m3": 9.0},
+        {"compound": "NNK", "iarc_class": "Group 1", "cancer_iur_per_ug_m3": 0.014, "non_cancer_rfc_ug_m3": null, "note": "CalEPA OEHHA CPF = 49 (mg/kg-d)^-1 * 20 m3/d / (70 kg * 1000 ug/mg) = 1.4e-2 (ug/m3)^-1 (Prop 65 NSRL = 0.014 ug/day)"},
+        {"compound": "NNN", "iarc_class": "Group 1", "cancer_iur_per_ug_m3": 4.0e-4, "non_cancer_rfc_ug_m3": null},
+        {"compound": "Cadmium (Cd)", "iarc_class": "Group 1", "cancer_iur_per_ug_m3": 1.8e-3, "non_cancer_rfc_ug_m3": 0.02},
+        {"compound": "Nickel (Ni)", "iarc_class": "Group 1", "cancer_iur_per_ug_m3": 2.4e-4, "non_cancer_rfc_ug_m3": 0.09},
+        {"compound": "Lead (Pb)", "iarc_class": "Group 2A", "cancer_iur_per_ug_m3": 1.2e-5, "non_cancer_rfc_ug_m3": null},
+        {"compound": "Diacetyl (2,3-Butanedione)", "iarc_class": "Not classified (Respiratory toxicant)", "cancer_iur_per_ug_m3": null, "non_cancer_rfc_ug_m3": 17.6}
+      ]
+    },
+    {
+      "source_id": "HEALTH-CANADA-TVPA-PROVINCIAL",
+      "title": "Health Canada Tobacco and Vaping Products Act (TVPA) & Provincial/Territorial Flavour & Age Laws",
+      "publisher": "Government of Canada / Provincial & Territorial Ministries of Health",
+      "data_type": "Regulatory and legal policy matrix",
+      "coverage": "All 13 Canadian provinces and territories",
+      "doi_or_url": "https://www.parl.ca/legisinfo/en/bill/42-1/s-5"
+    }
+  ]
+}

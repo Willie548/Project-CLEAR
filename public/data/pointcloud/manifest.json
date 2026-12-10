@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "desktopCount": 40000,
+  "phoneCount": 15000,
+  "format": "HHHBB",
+  "coordinateConvention": "Normalized 0..1 mapped to uint16 0..65535 (+y up, z centered at 32768); uint8 colorIndex 0..5; uint8 weight 0..255",
+  "states": {
+    "2d": {
+      "id": "2d",
+      "file": "/data/pointcloud/alveolar2d.bin",
+      "kind": "3d-acinus",
+      "title": "3D Alveolar Micro-Acinus",
+      "subtitle": "Clustered 3D Alveolar Sacs, Capillary Loops & IL-1β Macrophages",
+      "caption": "Seven clustered 3D alveolar sacs fed by a respiratory bronchiole stalk, showing how inhaled PM2.5 recruits IL-1β macrophage spheres beside EGFR-mutant Type II cells.",
+      "studentTakeaway": "Even without smoking, tiny PM2.5 particles reach delicate lung air sacs and signal immune cells to release IL-1β, waking up pre-existing EGFR mutations.",
+      "researchSpec": "Hill & Swanton (Nature 2023, PMID:37020004): PM2.5 triggers macrophage influx and IL-1β signaling that promotes EGFR-mutant alveolar Type II progenitor expansion (15–20% global LCINS share, LoPiccolo 2024).",
+      "scaleLabel": "180 μm 3D Alveolar Acinus",
+      "scaleRatio": "7 Clustered Sacs · 40,000 pts",
+      "palette": [
+        {
+          "color": "#EAE4D7",
+          "name": "Alveolar Sac Walls",
+          "detail": "Type I squamous dome membranes & respiratory bronchiole stalk"
+        },
+        {
+          "color": "#A9B8EE",
+          "name": "EGFR Type II Niche",
+          "detail": "Pre-existing EGFR Exon 19del / L858R progenitor clusters"
+        },
+        {
+          "color": "#94D2D6",
+          "name": "Toroidal Capillary Loops",
+          "detail": "3D gas-exchange microvascular rings wrapping each dome"
+        },
+        {
+          "color": "#E6AEC0",
+          "name": "IL-1β Macrophages",
+          "detail": "Inflammatory 3D macrophage spheres driving LCINS promotion"
+        },
+        {
+          "color": "#9FD5BE",
+          "name": "Surfactant Type II",
+          "detail": "Healthy cuboidal Type II pneumocytes across alveolar domes"
+        },
+        {
+          "color": "#EAB68C",
+          "name": "PM2.5 Micro-Deposits",
+          "detail": "Ambient fine particulate & co-exposure specks in airspaces"
+        }
+      ],
+      "marks": [
+        {
+          "label": "EGFR Type II Niche",
+          "x": 0.45,
+          "y": 0.56,
+          "z": 0.72,
+          "color": "#A9B8EE"
+        },
+        {
+          "label": "IL-1β Macrophage Sphere",
+          "x": 0.56,
+          "y": 0.52,
+          "z": 0.74,
+          "color": "#E6AEC0"
+        },
+        {
+          "label": "Toroidal Capillary Loop",
+          "x": 0.7,
+          "y": 0.44,
+          "z": 0.69,
+          "color": "#94D2D6"
+        },
+        {
+          "label": "Respiratory Bronchiole Stalk",
+          "x": 0.28,
+          "y": 0.69,
+          "z": 0.34,
+          "color": "#EAE4D7"
+        }
+      ],
+      "render": {
+        "additive": 0,
+        "glow": 0.16,
+        "fog": 0.28
+      },
+      "camera": {
+        "rotX": 0.34,
+        "rotY": -0.28,
+        "zoom": 1.06,
+        "swayYawDeg": 4.5,
+        "swayPitchDeg": 2.0
+      }
+    },
+    "3d": {
+      "id": "3d",
+      "file": "/data/pointcloud/lung3d.bin",
+      "kind": "3d-volume",
+      "title": "3D Airway Volume (G0–G23)",
+      "subtitle": "Proximal Hot-Coil Carbonyls & Deep Acinar PM2.5 / Radon Deposition",
+      "caption": "24-generation dichotomous airway volume contrasting proximal thermal aldehyde impaction at the carina (G0–G4) with deep acinar PM2.5 and radon alpha-decay clusters (G12–G23).",
+      "studentTakeaway": "Overheated vape coils deposit irritating acrolein and formaldehyde along the upper airways, while ultrafine particles and radon alpha radiation penetrate deep into terminal air sacs.",
+      "researchSpec": "Dichotomous G0–G23 airway deposition: G0–G4 thermal carbonyls (Sleiman 2016, PMID:27461870; Jensen 2015, PMID:25607446) vs G12–G23 sub-micron aerosol & radon Po-218/Po-214 alpha loci (Darby 2005, PMID:15613366).",
+      "scaleLabel": "24-cm Bilateral Thoracic Volume",
+      "scaleRatio": "G0–G23 Airway Tree · 40,000 pts",
+      "palette": [
+        {
+          "color": "#EAE4D7",
+          "name": "Bronchial Scaffold",
+          "detail": "G5–G11 conducting airway walls & structural collagen frame"
+        },
+        {
+          "color": "#A9B8EE",
+          "name": "Pleural Envelope",
+          "detail": "Bilateral thoracic boundary & conducting scaffold"
+        },
+        {
+          "color": "#94D2D6",
+          "name": "G12–G23 PM2.5 Acini",
+          "detail": "Terminal alveolar penetration of sub-micron aerosol"
+        },
+        {
+          "color": "#E6AEC0",
+          "name": "Radon α-Decay Acini",
+          "detail": "G12–G23 terminal polonium-218/214 alpha hotspots"
+        },
+        {
+          "color": "#9FD5BE",
+          "name": "Ciliary Clearance Zone",
+          "detail": "9.8 Hz mucociliary escalator along healthy bronchi"
+        },
+        {
+          "color": "#EAB68C",
+          "name": "G0–G4 Coil Carbonyls",
+          "detail": "Proximal acrolein (EPA RfC 0.02 μg/m³) & formaldehyde plume"
+        }
+      ],
+      "marks": [
+        {
+          "label": "G0–G1 Carina (Thermal Carbonyls)",
+          "x": 0.5,
+          "y": 0.7,
+          "z": 0.5,
+          "color": "#EAB68C"
+        },
+        {
+          "label": "G2–G4 Lobar Coil Deposition",
+          "x": 0.35,
+          "y": 0.54,
+          "z": 0.56,
+          "color": "#EAB68C"
+        },
+        {
+          "label": "G5–G11 Ciliary Clearance Zone",
+          "x": 0.67,
+          "y": 0.55,
+          "z": 0.52,
+          "color": "#9FD5BE"
+        },
+        {
+          "label": "G12–G23 Acini (PM2.5 + Radon α)",
+          "x": 0.32,
+          "y": 0.3,
+          "z": 0.42,
+          "color": "#E6AEC0"
+        }
+      ],
+      "render": {
+        "additive": 0,
+        "glow": 0.16,
+        "fog": 0.28
+      },
+      "camera": {
+        "rotX": 0.16,
+        "rotY": -0.34,
+        "zoom": 1.06,
+        "swayYawDeg": 4.5,
+        "swayPitchDeg": 2.0
+      }
+    },
+    "canada": {
+      "id": "canada",
+      "file": "/data/pointcloud/canada.bin",
+      "kind": "3d-pillars",
+      "title": "Canada Radon & Vaping Map",
+      "subtitle": "3D Canadian Coastline Basemap & 13 Rising Provincial Data Pillars",
+      "caption": "Crisp Canadian coastline and provincial outline basemap with 13 rising hexagonal pillars comparing indoor radon (>200 Bq/m³) and youth 15–19 vaping prevalence.",
+      "studentTakeaway": "Regional risk differs across Canada: indoor radon climbs highest in NB (20.6%), YT (19.6%), and MB (19.4%), while youth vaping peaks in NL (23.4%) and NS (21.7%).",
+      "researchSpec": "HC-RADON-2012 Table 3 (Canada 6.9% >200 Bq/m³; NB 20.6%, YT 19.6%, MB 19.4%, NU 0.0% permafrost) paired with CTNS 2022 Table 6 (YT/NT/NU not sampled) and CCS 2023 Table 1.4 (QC omitted due to separate projection method).",
+      "scaleLabel": "5,500 km 3D Albers Map",
+      "scaleRatio": "13 Pillars + Coastline · 40,000 pts",
+      "palette": [
+        {
+          "color": "#EAE4D7",
+          "name": "Coastlines & Lower Baseline",
+          "detail": "Canadian borders plus ON (4.6% radon / 10.7% 15–19) & BC (3.9% / 16.1%)"
+        },
+        {
+          "color": "#A9B8EE",
+          "name": "Peak Youth Vaping",
+          "detail": "CTNS 2022 15–19 ≥18.5%: NL 23.4%, NS 21.7%, PE 18.8%"
+        },
+        {
+          "color": "#94D2D6",
+          "name": "Moderate Exposure",
+          "detail": "QC (8.2% radon / 15.1% 15–19; CCS omitted) & AB (5.7% / 13.1%)"
+        },
+        {
+          "color": "#E6AEC0",
+          "name": "Peak Radon (≥19%)",
+          "detail": "HC-RADON-2012 >200 Bq/m³: NB 20.6%, YT 19.6%, MB 19.4%"
+        },
+        {
+          "color": "#9FD5BE",
+          "name": "Territories (CTNS Null)",
+          "detail": "NT (5.4% radon) & NU (0.0% permafrost ring) — not sampled in CTNS"
+        },
+        {
+          "color": "#EAB68C",
+          "name": "Elevated Radon (10–18%)",
+          "detail": "SK (15.7% radon) & NS (10.7% radon + 78.4 ASIR)"
+        }
+      ],
+      "marks": [
+        {
+          "label": "NB: 20.6% High Radon",
+          "x": 0.793,
+          "y": 0.782,
+          "z": 0.724,
+          "color": "#E6AEC0"
+        },
+        {
+          "label": "NL: 23.4% Youth Vaping",
+          "x": 0.773,
+          "y": 0.541,
+          "z": 0.564,
+          "color": "#A9B8EE"
+        },
+        {
+          "label": "MB: 19.4% High Radon",
+          "x": 0.425,
+          "y": 0.782,
+          "z": 0.66,
+          "color": "#E6AEC0"
+        },
+        {
+          "label": "YT/NT/NU: CTNS Not Sampled",
+          "x": 0.505,
+          "y": 0.305,
+          "z": 0.335,
+          "color": "#9FD5BE"
+        }
+      ],
+      "render": {
+        "additive": 0,
+        "glow": 0.16,
+        "fog": 0.28
+      },
+      "camera": {
+        "rotX": 0.54,
+        "rotY": -0.06,
+        "zoom": 1.0,
+        "swayYawDeg": 4.5,
+        "swayPitchDeg": 2.0
+      }
+    },
+    "multiexposure": {
+      "id": "multiexposure",
+      "file": "/data/pointcloud/multiexposure.bin",
+      "kind": "3d-airway-compare",
+      "title": "Healthy vs. Vaping Airway",
+      "subtitle": "Wide-Open 9.8 Hz Clean Bronchus vs. Constricted Vaping & Radon Airway",
+      "caption": "Side-by-side 3D bronchial cross-section tubes comparing a healthy wide-open 9.8 Hz ciliated airway (left) against a swollen vaping and radon airway (right) clogged with trapped aerosol and pierced by alpha tracks.",
+      "studentTakeaway": "Healthy lungs keep airways wide open and sweep dust upward at 9.8 Hz. Vaping swells the airway wall, blunts cilia down to 3.1–5.6 Hz, traps hot-coil aerosol inside, and compounds radon alpha injury.",
+      "researchSpec": "Comparative bronchial dosimetry: 9.8 Hz healthy clearance vs. 5.6 Hz PG/VG slowing (Durra 2025, PMID:40604837), 831 DMRs / 535 CpGs (Tommasi 2025, PMID:39133188; Herzog 2024, PMID:38503267), acrolein EPA RfC 0.02 μg/m³, and Dual-User LECR 146.1/100k.",
+      "scaleLabel": "Side-by-Side 3D Bronchial Tubes",
+      "scaleRatio": "20,000 pts / Tube · 40,000 pts",
+      "palette": [
+        {
+          "color": "#EAE4D7",
+          "name": "Healthy Bronchial Wall",
+          "detail": "Thin smooth outer airway wall (r = 0.148–0.175)"
+        },
+        {
+          "color": "#A9B8EE",
+          "name": "Peribronchial Support",
+          "detail": "Intact outer cartilage rings & structural bronchial sheath"
+        },
+        {
+          "color": "#C7B7EA",
+          "name": "Radon α-Radiation Tracks",
+          "detail": "Linear Po-218/Po-214 alpha recoil tracks piercing airway wall"
+        },
+        {
+          "color": "#E6AEC0",
+          "name": "Swollen Inflamed Wall",
+          "detail": "Thickened constricted wall narrowing airway lumen to r = 0.072"
+        },
+        {
+          "color": "#9FD5BE",
+          "name": "9.8 Hz Ciliary Crown",
+          "detail": "Tall synchronized clearance cilia vs. stunted 3.1–5.6 Hz stubs"
+        },
+        {
+          "color": "#EAB68C",
+          "name": "Trapped Vape Aerosol & Metals",
+          "detail": "Dense carbonyl droplets & coil metal specks clogging lumen"
+        }
+      ],
+      "marks": [
+        {
+          "label": "Healthy Open Wall & 9.8 Hz Cilia",
+          "x": 0.27,
+          "y": 0.66,
+          "z": 0.64,
+          "color": "#9FD5BE"
+        },
+        {
+          "label": "Clear Open Airway Lumen",
+          "x": 0.27,
+          "y": 0.54,
+          "z": 0.5,
+          "color": "#A9B8EE"
+        },
+        {
+          "label": "Swollen Constricted Airway Wall",
+          "x": 0.73,
+          "y": 0.67,
+          "z": 0.64,
+          "color": "#E6AEC0"
+        },
+        {
+          "label": "Trapped Vape Aerosol & Radon α",
+          "x": 0.73,
+          "y": 0.5,
+          "z": 0.56,
+          "color": "#C7B7EA"
+        }
+      ],
+      "render": {
+        "additive": 0,
+        "glow": 0.16,
+        "fog": 0.28
+      },
+      "camera": {
+        "rotX": 0.36,
+        "rotY": 0.0,
+        "zoom": 1.02,
+        "swayYawDeg": 4.5,
+        "swayPitchDeg": 2.0
+      }
+    }
+  }
+}

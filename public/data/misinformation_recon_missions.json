@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "slug": "harmless-water-vapour",
+    "title": "Carina Thermal Carbonyl Plume",
+    "anatomical_zone": "Tracheal Carina Bifurcation",
+    "target_3d": [
+      0.0,
+      0.45,
+      0.05
+    ],
+    "exposure_mode": "pod_nic_salt",
+    "camera_preset": "carina",
+    "myth": "E-cigarette aerosol is just harmless water vapour.",
+    "fact": "Heating PG/VG solvents above 200 C pyrosynthesizes formaldehyde (IARC Group 1) and acrolein (IARC Group 2A), tripling total aldehydes from 53 to 165 ug/puff at 4.8 V.",
+    "measured_figure": "165",
+    "measured_unit": "ug/puff",
+    "measured_label": "Total aldehydes at 4.8 V (Sleiman 2016)",
+    "citations": [
+      "PMID:27461870",
+      "PMID:23467656"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "food-grade-flavours",
+    "title": "Right Upper Lobe Flavour Impaction",
+    "anatomical_zone": "Right Upper Lobe Bronchus",
+    "target_3d": [
+      -0.52,
+      0.55,
+      0.08
+    ],
+    "exposure_mode": "sub_ohm_carbonyl",
+    "camera_preset": "organ",
+    "myth": "Food-grade fruit and candy flavours are safe to inhale.",
+    "fact": "Ingestion safety does not imply inhalation safety: 63.1% of 15-19 Canadian vapers choose fruit flavours (CTNS 2022), while heated diketones like diacetyl trigger irreversible bronchiolitis obliterans.",
+    "measured_figure": "63.1",
+    "measured_unit": "%",
+    "measured_label": "Youth (15-19) most-used fruit flavour (CTNS 2022)",
+    "citations": [
+      "PMID:27461870"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "acrolein-ciliary-stasis",
+    "title": "Left Terminal Bronchiole Ciliary Arrest",
+    "anatomical_zone": "Left Lower Lobe Terminal Bronchiole",
+    "target_3d": [
+      0.58,
+      -0.35,
+      0.12
+    ],
+    "exposure_mode": "sub_ohm_carbonyl",
+    "camera_preset": "alveoli",
+    "myth": "Acrolein only causes minor temporary throat irritation.",
+    "fact": "IARC Monograph 128 classifies acrolein as Group 2A; EPA IRIS sets its chronic inhalation RfC at 0.02 ug/m3 because it alkylates ciliary dynein and stalls mucociliary clearance.",
+    "measured_figure": "0.02",
+    "measured_unit": "ug/m3",
+    "measured_label": "U.S. EPA IRIS Acrolein non-cancer RfC",
+    "citations": [
+      "PMID:33248467",
+      "PMID:27461870"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "never-smoker-immunity",
+    "title": "Right Alveolar Niche LCINS Promotion",
+    "anatomical_zone": "Right Middle/Lower Alveolar Parenchyma",
+    "target_3d": [
+      -0.65,
+      -0.25,
+      0.1
+    ],
+    "exposure_mode": "radon_pm25",
+    "camera_preset": "alveoli",
+    "myth": "People who have never smoked cannot get lung cancer.",
+    "fact": "15-20% of lung cancers occur in never-smokers (LCINS), promoted by residential radon (20.6% of NB homes >200 Bq/m3) and PM2.5 macrophage IL-1beta activation of pre-existing EGFR clones.",
+    "measured_figure": "15-20",
+    "measured_unit": "%",
+    "measured_label": "Global lung cancer share in never-smokers",
+    "citations": [
+      "PMID:38195910",
+      "PMID:37020004",
+      "PMID:15613366"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "metal-free-aerosol",
+    "title": "Left Upper Lobe Metallic Coil Aerosol",
+    "anatomical_zone": "Left Upper Lobe Segmental Bronchi",
+    "target_3d": [
+      0.54,
+      0.48,
+      -0.05
+    ],
+    "exposure_mode": "pod_nic_salt",
+    "camera_preset": "organ",
+    "myth": "Vaping eliminates the toxic heavy metals found in tobacco smoke.",
+    "fact": "Metallic heating coils leach nickel, chromium, and lead directly into e-liquid and aerosol; 57% of daily-user aerosols in Olmedo et al. (2018) exceeded the ATSDR chronic MRL for nickel.",
+    "measured_figure": "57",
+    "measured_unit": "%",
+    "measured_label": "User aerosols exceeding ATSDR Ni MRL (Olmedo 2018)",
+    "citations": [
+      "PMID:29467105",
+      "PMID:23467656"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "dual-use-halves-risk",
+    "title": "Bilateral Basal Dual-Use Synergy",
+    "anatomical_zone": "Right Basal Alveolar Sacs",
+    "target_3d": [
+      -0.45,
+      -0.7,
+      0.15
+    ],
+    "exposure_mode": "dual_use",
+    "camera_preset": "alveoli",
+    "myth": "Dual-using a vape with fewer cigarettes cuts lung risk in half.",
+    "fact": "33.5% of Canadian vapers also smoke (CTNS 2022). Dual-use combines combustible TSNAs (NNK/NNN) with acrolein ciliary paralysis and leached metals, yielding peak combined HI and LECR.",
+    "measured_figure": "33.5",
+    "measured_unit": "%",
+    "measured_label": "Past-30-day vapers reporting current smoking (CTNS 2022)",
+    "citations": [
+      "PMID:31591243",
+      "PMID:23467656"
+    ]
+  }
+]

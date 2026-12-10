@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "pipeline_step": "02_epidemiological_analysis",
+    "project": "CLEAR",
+    "author": "Willie Wu",
+    "ctns_cycles": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
+  },
+  "cohort_trends": [
+    {
+      "age_cohort": "15-19",
+      "baseline_2019_pct": 15.1,
+      "latest_2022_pct": 13.6,
+      "abs_change_pct": -1.5,
+      "rel_change_pct": -9.93,
+      "cagr_pct": -3.43,
+      "annual_slope_pct_per_year": -0.6,
+      "r_squared": 0.6569,
+      "p_value": 0.18949,
+      "statistically_significant": false,
+      "kendall_tau": -0.667,
+      "daily_vaping_2022_pct": 6.5,
+      "daily_share_of_past30d_2022_pct": 47.8
+    },
+    {
+      "age_cohort": "20-24",
+      "baseline_2019_pct": 15.2,
+      "latest_2022_pct": 19.7,
+      "abs_change_pct": 4.5,
+      "rel_change_pct": 29.61,
+      "cagr_pct": 9.03,
+      "annual_slope_pct_per_year": 1.77,
+      "r_squared": 0.6402,
+      "p_value": 0.19986,
+      "statistically_significant": false,
+      "kendall_tau": 0.667,
+      "daily_vaping_2022_pct": 10.1,
+      "daily_share_of_past30d_2022_pct": 51.3
+    },
+    {
+      "age_cohort": "25+",
+      "baseline_2019_pct": 2.9,
+      "latest_2022_pct": 3.9,
+      "abs_change_pct": 1.0,
+      "rel_change_pct": 34.48,
+      "cagr_pct": 10.38,
+      "annual_slope_pct_per_year": 0.34,
+      "r_squared": 0.9966,
+      "p_value": 0.00173,
+      "statistically_significant": true,
+      "kendall_tau": 1.0,
+      "daily_vaping_2022_pct": 2.0,
+      "daily_share_of_past30d_2022_pct": 51.3
+    }
+  ],
+  "odds_ratios_vs_adults_25_plus": {
+    "2019": {
+      "year": 2019,
+      "youth_15_19_pct": 15.1,
+      "young_adult_20_24_pct": 15.2,
+      "adults_25_plus_pct": 2.9,
+      "odds_ratio_20_24_vs_25_plus": 6.0,
+      "odds_ratio_15_19_vs_25_plus": 5.96,
+      "prevalence_ratio_20_24_vs_25_plus": 5.24
+    },
+    "2020": {
+      "year": 2020,
+      "youth_15_19_pct": 14.4,
+      "young_adult_20_24_pct": 13.0,
+      "adults_25_plus_pct": 3.2,
+      "odds_ratio_20_24_vs_25_plus": 4.52,
+      "odds_ratio_15_19_vs_25_plus": 5.09,
+      "prevalence_ratio_20_24_vs_25_plus": 4.06
+    },
+    "2021": {
+      "year": 2021,
+      "youth_15_19_pct": 12.9,
+      "young_adult_20_24_pct": 17.2,
+      "adults_25_plus_pct": 3.6,
+      "odds_ratio_20_24_vs_25_plus": 5.56,
+      "odds_ratio_15_19_vs_25_plus": 3.97,
+      "prevalence_ratio_20_24_vs_25_plus": 4.78
+    },
+    "2022": {
+      "year": 2022,
+      "youth_15_19_pct": 13.6,
+      "young_adult_20_24_pct": 19.7,
+      "adults_25_plus_pct": 3.9,
+      "odds_ratio_20_24_vs_25_plus": 6.05,
+      "odds_ratio_15_19_vs_25_plus": 3.88,
+      "prevalence_ratio_20_24_vs_25_plus": 5.05
+    }
+  },
+  "provincial_disparity_summary": {
+    "ctns_sampled_provinces_count": 10,
+    "ctns_territories_excluded": [
+      "YT",
+      "NT",
+      "NU"
+    ],
+    "ctns_2022_canada_15plus_pct": 5.8,
+    "provincial_15plus_vaping_min": {
+      "code": "BC",
+      "name": "British Columbia",
+      "pct": 4.7
+    },
+    "provincial_15plus_vaping_max": {
+      "code": "MB",
+      "name": "Manitoba",
+      "pct": 7.8
+    },
+    "radon_canada_homes_above_200_bq_pct": 6.9,
+    "radon_peak_jurisdiction": {
+      "code": "NB",
+      "name": "New Brunswick",
+      "pct": 20.6
+    },
+    "ccs_2023_canada_excl_qc_baseline": {
+      "combined_per_100k": 58.9,
+      "male_per_100k": 60.1,
+      "female_per_100k": 58.4,
+      "source": "CCS 2023 Table 1.2 (excl. QC)"
+    },
+    "asir_range_ccs_2023": {
+      "min": {
+        "code": "BC",
+        "name": "British Columbia",
+        "asir": 55.2,
+        "male_asir": 53.6,
+        "female_asir": 56.8
+      },
+      "max": {
+        "code": "NS",
+        "name": "Nova Scotia",
+        "asir": 78.4,
+        "male_asir": 81.7,
+        "female_asir": 75.4
+      },
+      "male_min": {
+        "code": "BC",
+        "name": "British Columbia",
+        "asir": 53.6
+      },
+      "male_max": {
+        "code": "NS",
+        "name": "Nova Scotia",
+        "asir": 81.7
+      },
+      "female_min": {
+        "code": "ON",
+        "name": "Ontario",
+        "asir": 55.0
+      },
+      "female_max": {
+        "code": "NS",
+        "name": "Nova Scotia",
+        "asir": 75.4
+      },
+      "canada_excl_qc_baseline": {
+        "combined_per_100k": 58.9,
+        "male_per_100k": 60.1,
+        "female_per_100k": 58.4,
+        "source": "CCS 2023 Table 1.2 (excl. QC)"
+      }
+    },
+    "flavour_policy_counts": {
+      "comprehensive": 6,
+      "specialty_only": 3,
+      "none": 4
+    }
+  }
+}

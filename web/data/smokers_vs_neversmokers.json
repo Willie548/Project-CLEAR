@@ -1,0 +1,208 @@
+{
+  "project": "CLEAR",
+  "author": "Willie Wu",
+  "profiles": [
+    {
+      "id": "never_smoker_lcins",
+      "label": "Never-Smoker (LCINS)",
+      "subtitle": "Environmental & Actionable RTK Adenocarcinoma",
+      "population_share_or_prevalence": "15-20% of global lung cancer diagnoses (LoPiccolo et al. 2024)",
+      "primary_exposures": "Residential radon (6.9% Canadian homes >200 Bq/m3; NB 20.6%), ambient PM2.5, secondhand smoke",
+      "histology_or_pathology": "Predominantly lung adenocarcinoma in peripheral alveolar type II cells",
+      "driver_mutations": [
+        {
+          "gene": "EGFR (Exon 19del / L858R)",
+          "pct_share": 48.0,
+          "note": "Actionable tyrosine kinase driver enriched in LCINS"
+        },
+        {
+          "gene": "TP53",
+          "pct_share": 31.0,
+          "note": "Secondary tumor suppressor loss"
+        },
+        {
+          "gene": "ALK / ROS1 / RET Fusions",
+          "pct_share": 14.0,
+          "note": "Targetable chromosomal rearrangements"
+        },
+        {
+          "gene": "KRAS",
+          "pct_share": 7.0,
+          "note": "Uncommon relative to tobacco-associated adenocarcinoma"
+        }
+      ],
+      "mechanisms": [
+        "PM2.5 triggers macrophage influx and IL-1beta release, awakening pre-existing EGFR-mutant alveolar type II cells (Hill & Swanton, Nature 2023).",
+        "Residential radon alpha-particle decay elevates lung cancer risk by 8.4% per 100 Bq/m3 (Darby et al., BMJ 2005; Health Canada Radon Survey)."
+      ],
+      "myth": "Only cigarette smokers develop lung cancer.",
+      "reality": "15-20% of lung cancers occur in people who have never smoked, driven by radon, PM2.5 IL-1beta tumor promotion, and EGFR/ALK/ROS1 alterations.",
+      "citations": [
+        {
+          "label": "LoPiccolo et al., Nat Rev Clin Oncol 2024",
+          "pmid": "38195910",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38195910/"
+        },
+        {
+          "label": "Hill & Swanton, Nature 2023",
+          "pmid": "37020004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37020004/"
+        },
+        {
+          "label": "Darby et al., BMJ 2005",
+          "pmid": "15613366",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15613366/"
+        }
+      ]
+    },
+    {
+      "id": "youth_exclusive_vaper",
+      "label": "Youth Exclusive Vaper",
+      "subtitle": "Nicotine-Salt & Thermal Carbonyl Airway Stress",
+      "population_share_or_prevalence": "13.6% past-30-day in 15-19 (6.5% daily); 19.7% in 20-24 (10.1% daily, 47.5% ever) in CTNS 2022",
+      "primary_exposures": "Protonated nicotine salts, acrolein, formaldehyde, acetaldehyde, diacetyl, coil-leached Ni/Cr/Pb",
+      "histology_or_pathology": "Mucociliary dynein arrest, basal cell DNA damage, bronchiolar inflammation",
+      "driver_mutations": [
+        {
+          "gene": "8-OHdG & O6-mG DNA Adducts",
+          "pct_share": 68.0,
+          "note": "Experimental airway DNA adduct & repair suppression signal (Tang 2019)"
+        },
+        {
+          "gene": "Ciliary Stasis / Acrolein HQ",
+          "pct_share": 85.0,
+          "note": "Non-cancer EPA IRIS RfC = 0.02 ug/m3 exceedance index"
+        },
+        {
+          "gene": "EGFR / MAPK Stress Signaling",
+          "pct_share": 42.0,
+          "note": "Epithelial oxidative activation without established human cohort latency"
+        },
+        {
+          "gene": "KRAS / TP53 Clonal Burden",
+          "pct_share": 12.0,
+          "note": "Long-term human LC latency unestablished; mouse adenocarcinoma shown in Tang 2019"
+        }
+      ],
+      "mechanisms": [
+        "Glycerol dehydration and PG oxidation above 200 C generate acrolein (IARC Group 2A; EPA RfC 0.02 ug/m3) and formaldehyde (Sleiman et al. 2016).",
+        "57% of daily user aerosols exceed the ATSDR chronic MRL for nickel due to metallic coil leaching (Olmedo et al. 2018); mice exposed chronically develop lung adenocarcinoma (Tang et al. 2019)."
+      ],
+      "myth": "E-cigarette vapour is harmless water vapour and fruit flavouring.",
+      "reality": "63.1% of 15-19 vapers use fruit flavours, yet heated aerosols deliver IARC Group 1/2A aldehydes and coil-leached metals with non-cancer Acrolein HQ far above EPA IRIS RfC.",
+      "citations": [
+        {
+          "label": "Sleiman et al., ES&T 2016",
+          "pmid": "27461870",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27461870/"
+        },
+        {
+          "label": "Olmedo et al., EHP 2018",
+          "pmid": "29467105",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29467105/"
+        },
+        {
+          "label": "Tang et al., PNAS 2019",
+          "pmid": "31591243",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31591243/"
+        }
+      ]
+    },
+    {
+      "id": "dual_user",
+      "label": "Dual-User",
+      "subtitle": "Concurrent Combustible Smoke & High-Wattage Aerosol",
+      "population_share_or_prevalence": "33.5% of all past-30-day vapers (24.0% in 15-19, 24.3% in 20-24) also smoke cigarettes (CTNS 2022 Table 12)",
+      "primary_exposures": "Combustion PAHs + TSNAs (NNK/NNN) + high-power carbonyls + coil-leached Ni/Cd/Pb",
+      "histology_or_pathology": "Combined bronchial squamous metaplasia, impaired DNA repair, and alveolar macrophage activation",
+      "driver_mutations": [
+        {
+          "gene": "TP53",
+          "pct_share": 72.0,
+          "note": "Additive combustion & aldehyde DNA crosslink mutagenesis"
+        },
+        {
+          "gene": "KRAS (Codon 12/13)",
+          "pct_share": 34.0,
+          "note": "NNK O6-methylguanine G->A / G->T transversions"
+        },
+        {
+          "gene": "EGFR",
+          "pct_share": 9.0,
+          "note": "Lower share than never-smoker LCINS"
+        },
+        {
+          "gene": "ALK / ROS1 / RET Fusions",
+          "pct_share": 2.0,
+          "note": "Rare in heavy tobacco-exposed cohorts"
+        }
+      ],
+      "mechanisms": [
+        "Combines full combustible TSNA/PAH carcinogenic dose with e-cigarette acrolein-driven ciliary paralysis, trapping smoke particulates longer in bronchioles.",
+        "Produces the highest cumulative Non-Cancer Respiratory Hazard Index and Lifetime Excess Cancer Risk in CLEAR dosimetry."
+      ],
+      "myth": "Switching partway to vaping while still smoking cuts cancer risk in half.",
+      "reality": "Dual-use preserves combustible TSNA/PAH exposure while adding thermal acrolein and leached coil metals, yielding the highest combined toxicant load.",
+      "citations": [
+        {
+          "label": "Goniewicz et al., Tob Control 2014",
+          "pmid": "23467656",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23467656/"
+        },
+        {
+          "label": "IARC Vol 128 Acrolein, Lancet Oncol 2021",
+          "pmid": "33248467",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33248467/"
+        }
+      ]
+    },
+    {
+      "id": "combustible_smoker",
+      "label": "Combustible Smoker",
+      "subtitle": "High-Mutational-Burden Tobacco Carcinogenesis",
+      "population_share_or_prevalence": "10.9% current smoking in Canadians 15+ (7.7% in 20-24, 4.2% in 15-19; CTNS 2022 Table 1)",
+      "primary_exposures": "Mainstream tobacco smoke (>70 IARC carcinogens: NNK, NNN, BaP, 1,3-butadiene, Cd, Polonium-210)",
+      "histology_or_pathology": "Squamous cell carcinoma, small-cell lung cancer, and smoking-associated adenocarcinoma",
+      "driver_mutations": [
+        {
+          "gene": "TP53",
+          "pct_share": 75.0,
+          "note": "Dominant tobacco-signature tumor suppressor inactivation"
+        },
+        {
+          "gene": "KRAS (G12C / G12V)",
+          "pct_share": 32.0,
+          "note": "Classic smoking-associated oncogene mutation"
+        },
+        {
+          "gene": "EGFR",
+          "pct_share": 7.0,
+          "note": "Markedly less common than in LCINS"
+        },
+        {
+          "gene": "ALK / ROS1 / RET Fusions",
+          "pct_share": 1.0,
+          "note": "Rare compared to never-smokers"
+        }
+      ],
+      "mechanisms": [
+        "Direct DNA adduct formation (BPDE, O6-methylguanine) produces a 10x higher somatic tumor mutational burden than never-smoker lung cancer.",
+        "Drives the majority of Canada's projected 32,100 lung cancer diagnoses and 20,700 deaths in 2024 (Brenner et al., CMAJ 2024)."
+      ],
+      "myth": "All lung cancers share the same genetics and respond identically to therapy.",
+      "reality": "Smoker lung cancers carry high mutational burden dominated by TP53/KRAS, whereas never-smoker LCINS is enriched for actionable EGFR/ALK/ROS1 drivers.",
+      "citations": [
+        {
+          "label": "Brenner et al., CMAJ 2024",
+          "pmid": "38740416",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38740416/"
+        },
+        {
+          "label": "LoPiccolo et al., Nat Rev Clin Oncol 2024",
+          "pmid": "38195910",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38195910/"
+        }
+      ]
+    }
+  ]
+}
