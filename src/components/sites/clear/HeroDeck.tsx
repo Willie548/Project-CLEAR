@@ -857,7 +857,7 @@ export function HeroDeck() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Open Project CLEAR GitHub repository"
-                  title="View Project CLEAR on GitHub (Willie548/Project-Clear)"
+                  title="View Project CLEAR on GitHub (Willie548/Project-CLEAR)"
                   className="morpho-glass-pill btn-tactile inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[#111318] hover:text-black"
                 >
                   <GitHubMark className="h-[18px] w-[18px]" />

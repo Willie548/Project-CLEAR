@@ -1701,12 +1701,12 @@ export function CivicPolicySection() {
                   </div>
                   <div>
                     <div className="font-sans text-[14px] font-bold text-[#111318]">
-                      Fork on GitHub (Project-Clear)
+                      Fork on GitHub (Project-CLEAR)
                     </div>
                     <p className="mt-0.5 text-[12.5px] leading-relaxed text-[#2A303B]">
                       Clone{" "}
                       <code className="font-mono text-[11px] font-semibold">
-                        Willie548/Project-Clear
+                        Willie548/Project-CLEAR
                       </code>{" "}
                       to run{" "}
                       <code className="font-mono text-[11px] font-semibold">

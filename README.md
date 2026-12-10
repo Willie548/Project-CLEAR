@@ -3,8 +3,8 @@
 **Author**: Willie Wu · MSc in Interdisciplinary Oncology at UBC and BC Cancer Research Institute  
 **Grant Support**: [Supported by GLOCAL CANConnect Micro-grant Program (2026–27)](https://www.glocalfoundation.ca/programs/canconnect-microgrants/)  
 **License**: [MIT License](LICENSE) (Code) | ODbL (Synthesized Data)  
-**Live Observatory**: [https://willie548.github.io/Project-Clear/](https://willie548.github.io/Project-Clear/)  
-**GitHub Repository**: [https://github.com/Willie548/Project-Clear](https://github.com/Willie548/Project-Clear)
+**Live Observatory**: [https://willie548.github.io/Project-CLEAR/](https://willie548.github.io/Project-CLEAR/)  
+**GitHub Repository**: [https://github.com/Willie548/Project-CLEAR](https://github.com/Willie548/Project-CLEAR)
 
 Project CLEAR is an open-source epidemiological, geospatial, and inhalation toxicology research platform examining youth and young-adult vaping in Canada alongside environmental lung cancer drivers in never-smokers (LCINS).
 

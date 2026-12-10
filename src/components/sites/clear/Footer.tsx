@@ -77,11 +77,11 @@ export function Footer() {
             href={CLEAR_GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Open Project CLEAR GitHub repository (Willie548/Project-Clear)"
+            aria-label="Open Project CLEAR GitHub repository (Willie548/Project-CLEAR)"
             className="morpho-glass-pill btn-tactile inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-mono text-[12.5px] font-semibold text-[#111318]"
           >
             <GitHubMark className="h-4 w-4 text-[#111318] shrink-0" />
-            <span>Willie548/Project-Clear</span>
+            <span>Willie548/Project-CLEAR</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-[#111318]/70 shrink-0" aria-hidden="true" />
           </a>
         </div>

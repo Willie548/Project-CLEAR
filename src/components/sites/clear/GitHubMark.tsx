@@ -1,5 +1,5 @@
-export const CLEAR_GITHUB_URL = "https://github.com/Willie548/Project-Clear" as const;
-export const CLEAR_LIVE_URL = "https://willie548.github.io/Project-Clear/" as const;
+export const CLEAR_GITHUB_URL = "https://github.com/Willie548/Project-CLEAR" as const;
+export const CLEAR_LIVE_URL = "https://willie548.github.io/Project-CLEAR/" as const;
 
 export function GitHubMark({ className = "h-4 w-4" }: { className?: string }) {
   return (

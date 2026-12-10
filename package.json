@@ -3,10 +3,10 @@
   "version": "12.0.0",
   "private": true,
   "description": "CLEAR: Canadian Landscape of E-cigarette Awareness & Research",
-  "homepage": "https://willie548.github.io/Project-Clear/",
+  "homepage": "https://willie548.github.io/Project-CLEAR/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Willie548/Project-Clear.git"
+    "url": "https://github.com/Willie548/Project-CLEAR.git"
   },
   "author": "Willie Wu",
   "license": "MIT",
